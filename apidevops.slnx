@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="apidevops.Tests/apidevops.Tests.csproj" />
+  <Project Path="apidevops/apidevops.csproj" />
+</Solution>
